@@ -18,6 +18,12 @@
 
 韩喻泷同学做了 [Robonix：一种智能体式具身智能操作系统](https://mp.weixin.qq.com/s/Ci-8ZLsULkUfX_v_IxNstA)技术分享报告，介绍了 Robonix v1.1 新特性。 
 
+### hvisor 页帧分配器形式化验证论文发表于 FMCAD 2026
+
+2026年9月，FMCAD 2026 收录了关于 Rust 虚拟机监控器页帧分配器形式化验证的研究。作者使用 Verus 证明了该分配器的功能正确性，并检验了可部署实现与已验证实现的功能等价性。
+
+论文链接：[论文主页](https://repositum.tuwien.at/handle/20.500.12708/230520 ':ignore')
+
 ### 具身智能操作系统 Robonix v1.0 开源发布
 
 矽望社区研发的具身智能操作系统Robonix在2026年8月15日的CCF中国开源大会上
