@@ -4,6 +4,12 @@
 
 ## <i class="fa-regular fa-calendar-check"></i> 社区活动
 
+### Robonix 论文在 SCIENCE CHINA Information Sciences 发表
+
+2026年11月30日，论文 Robonix: an agentic operating system for embodied artificial intelligence 在 SCIENCE CHINA Information Sciences 以 NEWS & VIEWS 形式在线发表（2026, 69(12): 227101）。论文介绍了智能体式具身智能操作系统 Robonix 的设计。
+
+论文链接：[论文主页](https://www.sciengine.com/SCIS/doi/10.1007/s11432-026-5252-4 ':ignore')
+
 ### 具身智能操作系统 Robonix v1.1 开源发布
 
 2026年11月7日举行的2026 CCF中国软件大会上，矽望社区发布了具身智能操作系统Robonixv1.1版本，并预告将推出 Robonix开源创新激励计划。
