@@ -14,6 +14,12 @@
 * Han Y L, Zhang Z B, Chen K, Cao D G, Mei H. Robonix: an agentic operating system for embodied artificial intelligence. Sci China Inf Sci, 2026, 69(12): 227101, doi: 10.1007/s11432-026-5252-4, [论文主页](https://www.sciengine.com/SCIS/doi/10.1007/s11432-026-5252-4 ':ignore')
 
 
+## 会议论文
+
+<i class="fa-regular fa-newspaper"></i> **Formal Verification of a Memory Allocator for Rust Hypervisors: From Verified to Deployable Code with Functional Equivalence Guarantees**
+* Jun Liu, Jingxuan Liu, Shenghao Yuan, David Sanan, Kang Chen, Donggang Cao, Yongwang Zhao. Proceedings of the 26th Conference on Formal Methods in Computer-Aided Design (FMCAD 2026), pp. 516–526, doi: 10.34727/2026/isbn.978-3-85448-093-8_55, [论文主页](https://repositum.tuwien.at/handle/20.500.12708/230520 ':ignore')
+
+
 ## 报告
 
 
