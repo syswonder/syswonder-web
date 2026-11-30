@@ -7,6 +7,13 @@
 版本：v0.1，发布日期：2026年1月29日 [<i class="fa-regular fa-file-pdf"></i> 报告下载](http://syswonder-cdn.oscommunity.cn/Syswonder_EAIOS_whitepaper-v0.1.pdf ':ignore')，[白皮书修订日志](/changelog.md)
 
 
+## 期刊论文
+
+
+<i class="fa-regular fa-newspaper"></i> **Robonix: an agentic operating system for embodied artificial intelligence**
+* Han Y L, Zhang Z B, Chen K, Cao D G, Mei H. Robonix: an agentic operating system for embodied artificial intelligence. Sci China Inf Sci, 2026, 69(12): 227101, doi: 10.1007/s11432-026-5252-4, [论文主页](https://www.sciengine.com/SCIS/doi/10.1007/s11432-026-5252-4 ':ignore')
+
+
 ## 报告
 
 
