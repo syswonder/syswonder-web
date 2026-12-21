@@ -66,7 +66,8 @@ Robonix目标是为具身智能大脑提供跨越异构硬件的系统底座，�
 
 <i class="fa-brands fa-github"></i> 项目地址: [https://github.com/syswonder/robonix](https://github.com/syswonder/robonix) 
 
-<i class="fa-solid fa-book"></i> 项目网站: [https://robonix.syswonder.org](https://robonix.syswonder.org)
+<i class="fa-solid fa-book"></i> 项目网站: [https://robonix.ai](https://robonix.ai)  [https://robonix.cn](https://robonix.cn)
+
 
 <i class="fa-solid fa-envelopes-bulk"></i> 邮件列表: [robotos@syswonder.org](https://maillist.syswonder.org/mailman3/lists/robotos.syswonder.org/)
 
